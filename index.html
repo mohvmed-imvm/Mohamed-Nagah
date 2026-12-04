@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e6e8ef">
+  <title>Mohamed♡Nagah</title>
+  <meta property="og:type" content="website">
+<meta property="og:title" content="Happy Birthday kotyyy🥰🥰🥰">
+<meta property="og:description" content="">
+<meta property="og:image" content="https://mohvmed-imvm.github.io/DiablO-DiablA-2/photos/og.jpg">
+<meta property="og:url" content="">
+<meta name="twitter:card" content="summary_large_image">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="floaters" id="floaters" aria-hidden="true"></div>
+
+  <!-- 1) الباسوورد -->
+  <section class="screen lock" id="lock">
+    <div class="lock-card" id="lockCard">
+      <div class="teddy">🧸</div>
+      <h1>استنى استنى! 🔒</h1>
+      <p>الجواب ده سر... اكتب الباسوورد</p>
+      <input type="password" id="pass" placeholder="اكتب الباسوورد" autocomplete="off">
+      <button id="passBtn" type="button">افتح الجواب 🥹</button>
+      <span class="hint-text" id="hintText"></span>
+      <span class="err" id="err"></span>
+    </div>
+  </section>
+
+  <!-- 2) الجواب -->
+  <section class="screen stage" id="stage" hidden>
+    <h2 class="stage-title">شاطره</h2>
+    <button class="envelope" id="envelope" type="button" aria-label="افتح الجواب">
+      <span class="spark s1">♡</span><span class="spark s3">♡</span>
+      <span class="env-back"></span>
+      <span class="env-paper"><i></i><i></i><i></i></span>
+      <span class="env-front"></span>
+      <span class="env-flap"></span>
+      <span class="env-seal">♡</span>
+    </button>
+    <p class="tap">دوس ع الجواب</p>
+  </section>
+
+  <!-- 3) الصفحة -->
+  <main class="page" id="page">
+    <header class="hero">
+      <p class="over">✦ جواب مخصوص ليك ✦</p>
+      <h1>لـ <span class="name" id="name">اسم الشخص</span> <span class="wave">♡</span></h1>
+    </header>
+
+    <section class="letter reveal">
+      <span class="tape"></span>
+      <p id="msg"></p>
+      <span class="sign" id="sign"></span>
+    </section>
+
+    <section class="photos">
+      <figure class="reveal"><span class="tape sm"></span><img src="photo1.jpg" alt=""><figcaption></figcaption></figure>
+      <figure class="reveal"><span class="tape sm"></span><video src="video2.mp4" controls playsinline preload="metadata"></video><figcaption></figcaption></figure>
+      <figure class="reveal"><span class="tape sm"></span><img src="photo3.jpg" alt=""><figcaption></figcaption></figure>
+    </section>
+
+    <section class="surprise reveal">
+      <button id="surpriseBtn" type="button">♡</button>
+    </section>
+
+    <footer>made with <a href="https://mohvmed-imvm.github.io/4U-celebration/">4U</a></footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
